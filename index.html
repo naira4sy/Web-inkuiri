@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Repository | Chocomint</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="tag">✿ STUDENT LEARNING SPACE</span>
+            <h1>Web Repositori <br><span>Hasil Belajar</span></h1>
+            <p>Tempat menyimpan, berbagi, dan mengapresiasi hasil karya siswa kelas X.</p>
+            <a href="#upload" class="hero-btn">Mulai Berbagi ✦</a>
+        </div>
+
+    </header>
+
+<div class="marquee">
+    <div class="marquee-track">
+        LEARN ✦ CREATE ✦ SHARE ✦ INSPIRE ✦
+        LEARN ✦ CREATE ✦ SHARE ✦ INSPIRE ✦
+    </div>
+</div>
+
+<section class="mini-stats">
+
+    <div class="stat-box">
+        <span>01</span>
+        <p>LEARNING SPACE</p>
+    </div>
+
+    <div class="stat-box">
+        <span>02</span>
+        <p>CREATIVE STUDENTS</p>
+    </div>
+
+    <div class="stat-box">
+        <span>03</span>
+        <p>SHARED KNOWLEDGE</p>
+    </div>
+
+</section>
+
+    <main>
+
+        <section class="intro">
+            <span class="section-label">OUR LEARNING JOURNEY</span>
+            <h2>Belajar, Berkarya, <span>Berbagi!</span></h2>
+            <p>Integrasi Materi Pengelolaan Sampah</p>
+        </section>
+
+        <section class="upload-section" id="upload">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">✦ SHARE YOUR WORK</span>
+                    <h2>Upload Hasil Belajar</h2>
+                </div>
+                <span class="heading-icon">📚</span>
+            </div>
+
+            <form id="uploadForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Nama Murid</label>
+                        <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Kelas</label>
+                        <input type="text" id="kelas" placeholder="Contoh: PPLG X-2" required>
+                    </div>
+
+                    <div class="form-group full">
+                        <label>Mata Pelajaran</label>
+                        <select id="mapel" required>
+                            <option value="">Pilih Mata Pelajaran</option>
+                            <option>Bahasa Indonesia</option>
+                            <option>Matematika</option>
+                            <option>Bahasa Inggris</option>
+                            <option>PIPAS</option>
+                            <option>PAIBP</option>
+                            <option>Pendidikan Pancasila</option>
+                            <option>PJOK</option>
+                            <option>Informatika</option>
+                            <option>KKA</option>
+                            <option>Sejarah</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full">
+                        <label>Judul Tugas / Ringkasan Materi</label>
+                        <input type="text" id="judul" placeholder="Tuliskan judul tugas kamu..." required>
+                    </div>
+
+                    <div class="form-group full">
+                        <label>Hasil Pemahaman / Catatan Belajar</label>
+                        <textarea id="catatan" placeholder="Ceritakan pemahaman kamu tentang materi..." required></textarea>
+                    </div>
+
+                    <div class="form-group full">
+                        <label>Unggah Berkas / Foto Hasil Karya</label>
+                        <label class="file-upload" for="file">
+                            <span>📁</span>
+                            <strong id="fileName">Klik untuk memilih berkas</strong>
+                            <small>PNG, JPG, PDF, DOC, DOCX</small>
+                        </label>
+                        <input type="file" id="file" accept="image/*,.pdf,.doc,.docx">
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Simpan & Display Karya <span>✦</span>
+                </button>
+
+            </form>
+        </section>
+
+        <section class="repository">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">✿ STUDENT COLLECTION</span>
+                    <h2>Daftar Hasil Belajar</h2>
+                    <p>Kumpulan karya dan pemahaman siswa.</p>
+                </div>
+                <div class="book-icon">🍃</div>
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput" placeholder="Cari judul, nama, atau mata pelajaran...">
+            </div>
+
+            <div class="repository-info">
+                <span>✦ Student Works</span>
+                <span id="totalKarya">3 Karya</span>
+            </div>
+
+            <div id="daftarHasil" class="result-grid">
+
+                <article class="hasil">
+                    <span class="mapel">PIPAS</span>
+                    <h3>Analisis Dampak Sampah Plastik terhadap Lingkungan</h3>
+                    <small>Oleh: Ahmad Rian | Kelas: PPLG X1</small>
+                    <p>Pengelolaan sampah daur ulang dapat mengurangi limbah di TPS. Sampah anorganik seperti botol bekas dapat diolah menjadi kerajinan.</p>
+                    <div class="card-footer">
+                        <span>✿ Hasil Belajar</span>
+                    </div>
+                </article>
+
+                <article class="hasil">
+                    <span class="mapel sejarah">SEJARAH</span>
+                    <h3>Sejarah Penanganan Sampah dari Masa ke Masa</h3>
+                    <small>Oleh: Siti Rahma | Kelas: X PPLG 2</small>
+                    <p>Studi mengenai bagaimana masyarakat zaman dahulu memanfaatkan sampah organik sebagai pupuk alami sebelum maraknya penggunaan kantong plastik.</p>
+                    <div class="card-footer">
+                        <span>✿ Hasil Belajar</span>
+                    </div>
+                </article>
+
+                <article class="hasil">
+                    <span class="mapel paibp">PAIBP</span>
+                    <h3>Tinjauan Etika dan Kebersihan Lingkungan dalam Pandangan Agama</h3>
+                    <small>Oleh: Budi Santoso | Kelas: X PPLG 1</small>
+                    <p>Kebersihan sebagian dari iman. Mengelola sampah rumah tangga dengan baik adalah bentuk tanggung jawab terhadap sesama manusia dan alam.</p>
+                    <div class="card-footer">
+                        <span>✿ Hasil Belajar</span>
+                    </div>
+                </article>
+
+            </div>
+
+            <p id="emptyMessage" class="empty-message" hidden>
+                Belum ada karya yang ditemukan. Coba kata kunci lain! 🌱
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-icon">✿</div>
+        <h3>Keep Learning, Keep Growing!</h3>
+        <p>© 2026 Jurusan PPLG - Proyek Kolaborasi Hasil Belajar Pengelolaan Sampah</p>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>
